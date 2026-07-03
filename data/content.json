@@ -1,0 +1,121 @@
+{
+  "site": {
+    "brand": "Radin Sports",
+    "title": "Radin Sports | Fitness Gear & Sports Goods Manufacturer, Sialkot",
+    "description": "Radin Sports is a Sialkot-based manufacturer and exporter of fitness gear, compression wear, lifting grips, elbow supports, and caps, built for gyms, retailers, and private-label brands worldwide.",
+    "domain": "radinsports.com",
+    "email": "info@radinsports.com"
+  },
+  "social": {
+    "instagram": "radinsports",
+    "tiktok": "", "youtube": "", "snapchat": "", "shopmy": "",
+    "cashapp": "", "venmo": "", "paypal": "", "wishlist": ""
+  },
+  "stats": [
+    { "n": "Sialkot", "l": "WHERE WE MAKE IT" },
+    { "n": "Export", "l": "SHIPPED WORLDWIDE" },
+    { "n": "OEM", "l": "PRIVATE LABEL" },
+    { "n": "Custom", "l": "MADE TO ORDER" }
+  ],
+  "marquee": ["Fitness Gear","Compression Wear","Lifting Grips","Elbow Support","Caps","Private Label","Custom Orders","Export Quality"],
+  "home": {
+    "kicker": "SIALKOT, PAKISTAN",
+    "h1line1": "RADIN",
+    "h1line2": "SPORTS",
+    "sub_bold": "Sports goods and fitness gear, manufactured and exported.",
+    "sub_rest": "We make fitness equipment, compression wear, lifting grips, elbow supports, and caps for gyms, retailers, and private-label brands. Built to order, checked batch by batch, shipped worldwide.",
+    "portrait": "/assets/hero.jpg",
+    "portraitTag": "RDS",
+    "portraitTagSub": "RADIN SPORTS",
+    "primaryCtaLabel": "Request a Quote",
+    "ghostCtaLabel": "See Products",
+    "workEyebrow": "WHAT WE MAKE",
+    "workTitle": "BUILT FOR TRAINING",
+    "blocks": []
+  },
+  "pages": {
+    "modeling": {
+      "nav": "Products",
+      "eyebrow": "OUR RANGE",
+      "title": "PRODUCTS",
+      "intro": "We manufacture a full range of training and performance gear. Fitness products, compression wear, lifting grips, elbow supports, caps, and casual wear. Every item can be made to your spec and branded with your own label. Ask us for the full product catalogue.",
+      "videoId": "", "videoCaption": "",
+      "gallery": [
+        { "src": "/media/tile_fitness.jpg", "alt": "Radin Sports fitness gear and training equipment", "caption": "FITNESS GEAR" },
+        { "src": "/media/tile_compression.jpg", "alt": "Radin Sports compression and performance wear", "caption": "COMPRESSION WEAR" },
+        { "src": "/media/tile_grips.jpg", "alt": "Radin Sports lifting grips, RDS-2151 series", "caption": "LIFTING GRIPS" }
+      ],
+      "ctaLabel": "REQUEST CATALOGUE",
+      "blocks": []
+    },
+    "acting": {
+      "nav": "Range",
+      "eyebrow": "MORE PRODUCTS",
+      "title": "MORE FROM THE LINE",
+      "intro": "Beyond the core gear, we make elbow supports, caps and headwear, and casual and training apparel. Standard designs or fully customized. Tell us what you need and we will quote it.",
+      "videoId": "", "videoCaption": "",
+      "gallery": [
+        { "src": "/media/tile_elbow.jpg", "alt": "Radin Sports elbow support, RDS-2101 series", "caption": "ELBOW SUPPORT" },
+        { "src": "/media/tile_caps.jpg", "alt": "Radin Sports caps and headwear", "caption": "CAPS & HEADWEAR" },
+        { "src": "/media/tile_label.jpg", "alt": "Radin Sports private label manufacturing", "caption": "PRIVATE LABEL" }
+      ],
+      "ctaLabel": "ASK ABOUT A PRODUCT",
+      "blocks": []
+    },
+    "content-creation": {
+      "nav": "Services",
+      "eyebrow": "HOW WE WORK",
+      "title": "SERVICES",
+      "intro": "We work with gyms, retailers, and brands that want their own gear. Custom manufacturing to your spec, private labeling with your logo, and export shipping worldwide. Small runs or bulk orders, we handle it from sample to delivery.",
+      "videoId": "", "videoCaption": "",
+      "gallery": [
+        { "src": "/media/tile_custom.jpg", "alt": "Radin Sports custom manufacturing", "caption": "CUSTOM MANUFACTURING" },
+        { "src": "/media/tile_export.jpg", "alt": "Radin Sports worldwide export", "caption": "GLOBAL EXPORT" },
+        { "src": "/media/tile_quality.jpg", "alt": "Radin Sports quality assurance", "caption": "QUALITY ASSURED" }
+      ],
+      "ctaLabel": "START A PROJECT",
+      "blocks": []
+    },
+    "about": {
+      "nav": "About",
+      "eyebrow": "THE COMPANY",
+      "title": "ABOUT RADIN SPORTS",
+      "heroImage": "/media/about_hero.jpg",
+      "big": "Sports goods,|made in|Sialkot.",
+      "paragraphs": [
+        "Radin Sports is a manufacturer and exporter of sports goods and accessories, based in Sialkot, Pakistan. We make fitness gear, compression wear, lifting grips, elbow supports, and caps for customers around the world.",
+        "We like to deliver good quality products and honest service. Whether you need stock designs or your own private-label range, we can make it to your spec and ship it to you. Send us a message and we will get back to you with options and a quote."
+      ],
+      "pills": ["MANUFACTURER","EXPORTER","PRIVATE LABEL","CUSTOM ORDERS"],
+      "videoId": "", "videoCaption": "",
+      "guide": {
+        "eyebrow": "FREE ON REQUEST",
+        "title": "PRODUCT CATALOGUE",
+        "body": "Want to see the full range? Ask for our product catalogue and we will send it over, along with pricing for the items you are interested in.",
+        "image": "/assets/guide.jpg",
+        "ctaLabel": "REQUEST CATALOGUE",
+        "ctaHref": "mailto:info@radinsports.com?subject=Product%20Catalogue%20Request"
+      },
+      "partner": { "code": "", "text_pre": "", "text_rest": "", "ctaLabel": "", "ctaHref": "" },
+      "blocks": []
+    },
+    "contact": {
+      "nav": "Contact",
+      "eyebrow": "GET IN TOUCH",
+      "title": "Let's talk",
+      "intro": "Tell us what you need and we will get back to you. Email info@radinsports.com or call 0092 306 9255012. We are based in Mohalla Habib Pura, Sialkot, Punjab, Pakistan.",
+      "connectEyebrow": "Find Us",
+      "blocks": []
+    }
+  },
+  "promoLinks": [],
+  "booking": {
+    "eyebrow": "GET STARTED",
+    "title": "Request a quote",
+    "intro": "Ready to order gear or start a private-label run? Send us the details and we will reply with options and pricing. Bulk and custom orders welcome.",
+    "ctaLabel": "Request a Quote",
+    "url": "",
+    "phone": "0092 306 9255012",
+    "note": "Based in Sialkot, Pakistan. We reply to every inquiry."
+  }
+}
