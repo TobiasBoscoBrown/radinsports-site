@@ -30,7 +30,7 @@ export default function Nav({ brand, email, pages }) {
               {pages[t.key]?.nav || t.key}
             </Link>
           ))}
-          <Link href="/contact" className="nav-cta">Book Me</Link>
+          <Link href="/contact" className="nav-cta">Get a Quote</Link>
         </nav>
       </div>
     </header>
